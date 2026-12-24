@@ -1,0 +1,7 @@
+version=1.3.0
+tamano=2294474
+sha256=ae62744ff5fbb2ec36f3f7b2fd9d41db646fd96c3d91a69b9b48b6676bb7bf96
+archivo=https://github.com/GalaxyDuckZ2/Yuri-Files/raw/main/instalador/Yuri-Files-1.3.0.exe
+nota=Actualizaciones desde la app, con un clic
+nota=Cada versión va firmada: si alguien la cambia, no se instala
+firma=dc963e3bb350d26216bdf49020fe63176b4699c29dee59cb6ffe35dacc69d65d9fb177ab253684773d88cc81495994d863fba0352a267b33baf6105df5a8000d
