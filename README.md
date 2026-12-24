@@ -2,7 +2,7 @@
 
 Un explorador de archivos para Windows, rápido y con diseño de vidrio. Hecho por YUNA Corp.
 
-### [Descargar Yuri Files 1.3.0](https://github.com/GalaxyDuckZ2/Yuri-Files/raw/main/instalador/Yuri-Files-1.3.0.exe)
+### [Descargar Yuri Files 1.3.1](https://github.com/GalaxyDuckZ2/Yuri-Files/raw/main/instalador/Yuri-Files-1.3.1.exe)
 
 Para Windows 10 y 11 de 64 bits. Se instala solo para tu usuario y no pide permisos de administrador.
 
